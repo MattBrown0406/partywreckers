@@ -65,7 +65,27 @@ const addToMailchimp = async (email: string, source: string, extraTags: string[]
   if (response.ok) return "added";
 
   const problem = await response.json().catch(() => ({}));
-  if (response.status === 400 && problem?.title === "Member Exists") return "already_listed";
+  if (response.status === 400 && problem?.title === "Member Exists") {
+    // Contacts added by the Ecosystem Spine hub are "transactional". Move them to
+    // "pending" so Mailchimp sends its confirmation email, same as a new signup.
+    const memberUrl = `https://${dataCenter}.api.mailchimp.com/3.0/lists/${audienceId}/members/${encodeURIComponent(email.toLowerCase())}`;
+    const headers = { Authorization: `Basic ${btoa(`anystring:${apiKey}`)}`, "Content-Type": "application/json" };
+    const member = await fetch(memberUrl, { headers, signal: AbortSignal.timeout(10000) })
+      .then((r) => (r.ok ? r.json() : null)).catch(() => null) as { status?: string } | null;
+    if (member?.status === "transactional") {
+      const upgraded = await fetch(memberUrl, {
+        method: "PATCH", headers, body: JSON.stringify({ status: "pending" }), signal: AbortSignal.timeout(10000),
+      });
+      if (upgraded.ok) {
+        await fetch(`${memberUrl}/tags`, {
+          method: "POST", headers, signal: AbortSignal.timeout(10000),
+          body: JSON.stringify({ tags: ["partywreckers.com", `source:${source}`, ...extraTags].map((name) => ({ name, status: "active" })) }),
+        }).catch(() => undefined);
+        return "added";
+      }
+    }
+    return "already_listed";
+  }
   if (response.status >= 400 && response.status < 500) {
     console.warn("[newsletter-signup] Mailchimp rejected signup:", response.status, problem?.title, problem?.detail);
     return "rejected";

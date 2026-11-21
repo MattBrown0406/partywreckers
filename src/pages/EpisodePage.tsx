@@ -9,6 +9,8 @@ import TranscriptDialog from "@/components/TranscriptDialog";
 import FollowButtons from "@/components/FollowButtons";
 import FollowPrompt from "@/components/FollowPrompt";
 import EpisodeFunnelPanel from "@/components/EpisodeFunnelPanel";
+import FamilyBridgeBanner from "@/components/FamilyBridgeBanner";
+import { episodeFunnelTone } from "@/lib/episodeFunnelTone";
 import EpisodeListenerQuestions from "@/components/EpisodeListenerQuestions";
 import { Button } from "@/components/ui/button";
 import { podcastFeedSnapshot } from "@/data/podcastFeedSnapshot";
@@ -240,8 +242,10 @@ const EpisodePage = () => {
         </article>
 
         <div className="mt-12">
-          <EpisodeFunnelPanel tone="support" />
+          <EpisodeFunnelPanel tone={episodeFunnelTone(episode.title, description)} />
         </div>
+
+        <FamilyBridgeBanner />
 
         {(previous || next) && (
           <nav aria-label="More episodes" className="mt-10 grid gap-4 sm:grid-cols-2">

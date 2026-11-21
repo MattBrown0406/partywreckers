@@ -1,4 +1,12 @@
 # Current task
+## Four requested changes (2026-11-21)
+- [x] Correct the shared FamilyBridge App Store link.
+- [x] Select episode-page funnel tone from title and description; leave Episodes.tsx unchanged.
+- [x] Add the existing FamilyBridge banner directly below the episode funnel panel.
+- [x] Upgrade existing transactional Mailchimp members to pending without changing other newsletter logic.
+- [x] Focused topic and mocked Mailchimp tests passed; existing quiz tests passed (142 checks); all three episode tones, banner placement, App Store destination and phone fit verified; build OK; newsletter-signup deployed and invalid-input check returned 400. Frontend left unpublished. Existing managed logo asset cannot render on localhost; live Mailchimp confirmation delivery was not tested.
+
+## Previous task
 ## FamilyBridge logo update (2026-11-18)
 - [x] Upload the new FamilyBridge logo and replace every FamilyBridge promotional image.
 - [x] Add the new logo to the homepage FamilyBridge promotion and update the site icon.
