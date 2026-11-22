@@ -1,3 +1,4 @@
+import blogImagePeoplePlacesThings from "@/assets/blog-people-places-and-things-in-recovery.jpg";
 import blogImageGrandparentsEnabling from "@/assets/blog-grandparents-enabling-addiction.jpg";
 import blogImageCodependencyAndAddiction from "@/assets/blog-codependency-and-addiction.jpg";
 import blogImageBelievingPromises from "@/assets/blog-believing-an-addicts-promises.jpg";
@@ -185,6 +186,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "people-places-and-things-in-recovery",
+    title: "People, Places, and Things in Recovery: The Night I Deleted 61 Phone Numbers",
+    date: "November 22, 2026",
+    image: blogImagePeoplePlacesThings,
+    imageAlt: "A young adult man deleting contacts on a flip phone while his sponsor sits beside him in a modest bedroom",
+    excerpt: "Changing people, places, and things in recovery saved my life. Interventionist Matt Brown on what to let go of, what to keep, and how families can help.",
+    category: "Recovery"
+  },
   {
     id: "grandparents-enabling-addiction",
     title: "Grandparents Enabling Addiction: When Grandma Is the Back Door",

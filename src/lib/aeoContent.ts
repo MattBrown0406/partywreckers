@@ -319,6 +319,26 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "people-places-and-things-in-recovery": {
+    eyebrow: "Article answer",
+    title: "What does people, places, and things mean in recovery?",
+    answer: "It means changing the people, places, objects and routines connected to drinking or drug use. Protect early sobriety by creating distance from people who supply or pressure you, changing familiar using routes and rituals, and replacing those connections with sober support. Families can respect these boundaries and stop maintaining the old patterns with money or excuses.",
+    bullets: [
+      "Create distance from dealers, using buddies and anyone who undermines sobriety.",
+      "Change routes, clear the house and clean up phone contacts and apps.",
+      "Replace old using hours with meetings, exercise and supportive calls.",
+      "Plan exits for unavoidable events and review decisions with trusted recovery support.",
+    ],
+    nextSteps: [
+      "Ask a sponsor or trusted recovery person to help identify your triggers.",
+      "Build new routines and connections rather than only removing the old ones.",
+      "Ask family members for specific accommodations without treating boundaries as rejection.",
+    ],
+    links: [
+      { label: "Relapse warning signs", href: "/blog/relapse-warning-signs" },
+      { label: "The Party Wreckers podcast", href: "/episodes" },
+    ],
+  },
   "grandparents-enabling-addiction": {
     eyebrow: "Article answer",
     title: "What does grandparents enabling addiction look like?",

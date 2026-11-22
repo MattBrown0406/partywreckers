@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-18T23:36:33.289Z",
+  "generatedAt": "2026-11-22T23:39:07.009Z",
   "routes": [
     "/",
     "/advertise",
@@ -36,7 +36,6 @@
     "/blog/closest-i-came-to-drinking-again",
     "/blog/co-parenting-with-an-addicted-ex",
     "/blog/codependency-and-addiction",
-    "/blog/grandparents-enabling-addiction",
     "/blog/coming-home-from-rehab-what-families-arent-prepared-for",
     "/blog/communication-addiction-families",
     "/blog/comparison-trap-minimizing-addiction",
@@ -75,6 +74,7 @@
     "/blog/giving-money-to-an-addicted-loved-one",
     "/blog/good-days-trap-intermittent-reinforcement",
     "/blog/grandparent-addiction-family",
+    "/blog/grandparents-enabling-addiction",
     "/blog/grandparents-raising-grandchildren-addiction",
     "/blog/guilt-vs-responsibility",
     "/blog/helping-vs-enabling",
@@ -127,6 +127,7 @@
     "/blog/patience-alone-fails",
     "/blog/patience-in-recovery",
     "/blog/peacekeeper-conflict-avoidance-addiction-family",
+    "/blog/people-places-and-things-in-recovery",
     "/blog/rebuilding-trust-in-recovery-families",
     "/blog/recovery-roadmap",
     "/blog/relapse-warning-signs",

@@ -1,4 +1,10 @@
 # Current task
+## People, Places, and Things in Recovery (2026-11-22)
+- [x] Add the full November 22 article (38 content blocks), five FAQs, and an adults-only photo generated with Media CLI.
+- [x] Register the article in blog data, answer summaries, sitemap and prerender routes (287 routes).
+- [x] Full text, FAQs, photo, canonical, description, FAQ schema, blog listing, related article navigation and desktop/phone fit verified; no page errors; build OK; quiz tests passed. Left unpublished. Suggested loneliness article does not exist, so its link was omitted; Freedom Interventions links to the contact page.
+
+## Previous task
 ## Four requested changes (2026-11-21)
 - [x] Correct the shared FamilyBridge App Store link.
 - [x] Select episode-page funnel tone from title and description; leave Episodes.tsx unchanged.

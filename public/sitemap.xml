@@ -171,11 +171,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://partywreckers.com/blog/grandparents-enabling-addiction</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://partywreckers.com/blog/codependency-and-addiction</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -367,6 +362,11 @@
   </url>
   <url>
     <loc>https://partywreckers.com/blog/grandparent-addiction-family</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://partywreckers.com/blog/grandparents-enabling-addiction</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -627,6 +627,11 @@
   </url>
   <url>
     <loc>https://partywreckers.com/blog/peacekeeper-conflict-avoidance-addiction-family</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://partywreckers.com/blog/people-places-and-things-in-recovery</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
