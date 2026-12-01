@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "support-team-for-a-loved-one-with-addiction": {
+    eyebrow: "Article answer",
+    title: "How do you build a support team for a loved one with addiction?",
+    answer: "Start by privately telling one or two trusted people what you have seen and asking what they have noticed. Add people who see different parts of your loved one's life, then include a family therapist, support group, or interventionist. A strong team compares notes, agrees on boundaries, prepares treatment options, and shares the emotional load instead of keeping separate secrets.",
+    bullets: [
+      "Choose concerned, steady people who are willing to act, not just talk.",
+      "Share specific observations rather than labels or a diagnosis.",
+      "Leave out anyone still using with your loved one or likely to undermine the plan.",
+      "Three to six committed people usually provide support without feeling like an ambush.",
+    ],
+    nextSteps: [
+      "Make one private call this week and describe what you have observed.",
+      "Ask for one small commitment, such as attending a family meeting or professional call.",
+      "Agree on boundaries and research treatment before the next crisis.",
+    ],
+    links: [
+      { label: "Family Support Without Enabling", href: "/blog/family-support-enabling" },
+      { label: "You Don't Need the Whole Family on Board", href: "/blog/you-dont-need-whole-family-on-board-to-start" },
+      { label: "Talk to an interventionist", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "people-places-and-things-in-recovery": {
     eyebrow: "Article answer",
     title: "What does people, places, and things mean in recovery?",

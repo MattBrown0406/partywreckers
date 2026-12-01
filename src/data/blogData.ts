@@ -1,3 +1,4 @@
+import blogImageSupportTeam from "@/assets/blog-support-team-for-loved-one.jpg";
 import blogImagePeoplePlacesThings from "@/assets/blog-people-places-and-things-in-recovery.jpg";
 import blogImageGrandparentsEnabling from "@/assets/blog-grandparents-enabling-addiction.jpg";
 import blogImageCodependencyAndAddiction from "@/assets/blog-codependency-and-addiction.jpg";
@@ -186,6 +187,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "support-team-for-a-loved-one-with-addiction",
+    title: "The People You Haven't Told: Building a Support Team for a Loved One With Addiction",
+    date: "November 30, 2026",
+    image: blogImageSupportTeam,
+    imageAlt: "Four adults comparing notes around a kitchen table as they build a support team for a loved one",
+    excerpt: "Trying to help a loved one with addiction all alone? Interventionist Matt Brown explains how to build a support team, who to tell, and what to do first.",
+    category: "Family Support"
+  },
   {
     id: "people-places-and-things-in-recovery",
     title: "People, Places, and Things in Recovery: The Night I Deleted 61 Phone Numbers",

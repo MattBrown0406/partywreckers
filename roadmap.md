@@ -1,4 +1,10 @@
 # Current task
+## Support Team for a Loved One With Addiction (2026-11-30)
+- [x] Add the complete November 30 article, five FAQs, and an adults-only photo.
+- [x] Register the article in blog data, answer summaries, sitemap, and prerender routes (288 routes).
+- [x] Verify article content, links, metadata, photo, and desktop/mobile reading; build OK; left unpublished. The suggested Folding Chair article does not exist, so the closest existing family-support article is linked instead. Deployment-output validation requires dist, unavailable in the sandbox.
+
+## Previous task
 ## People, Places, and Things in Recovery (2026-11-22)
 - [x] Add the full November 22 article (38 content blocks), five FAQs, and an adults-only photo generated with Media CLI.
 - [x] Register the article in blog data, answer summaries, sitemap and prerender routes (287 routes).
