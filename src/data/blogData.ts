@@ -1,3 +1,4 @@
+import blogImageAskingForHelp from "@/assets/blog-asking-for-help-in-recovery.jpg";
 import blogImageSupportTeam from "@/assets/blog-support-team-for-loved-one.jpg";
 import blogImagePeoplePlacesThings from "@/assets/blog-people-places-and-things-in-recovery.jpg";
 import blogImageGrandparentsEnabling from "@/assets/blog-grandparents-enabling-addiction.jpg";
@@ -187,6 +188,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "asking-for-help-in-recovery",
+    title: "Asking for Help in Recovery: The Phone That Weighed 500 Pounds",
+    date: "December 1, 2026",
+    image: blogImageAskingForHelp,
+    imageAlt: "A young adult man in early recovery hesitating to call someone from his handwritten support list",
+    excerpt: "Asking for help in recovery felt impossible to me. Interventionist Matt Brown on the phone that weighed 500 pounds, and how to finally make the call today.",
+    category: "Recovery"
+  },
   {
     id: "support-team-for-a-loved-one-with-addiction",
     title: "The People You Haven't Told: Building a Support Team for a Loved One With Addiction",

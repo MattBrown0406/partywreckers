@@ -126,6 +126,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://partywreckers.com/blog/asking-for-help-in-recovery</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://partywreckers.com/blog/bad-night-myth</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

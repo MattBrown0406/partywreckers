@@ -1,4 +1,10 @@
 # Current task
+## Asking for Help in Recovery (2026-12-01)
+- [x] Add the complete December 1 article, five FAQs, and an adults-only photo.
+- [x] Register the article in blog data, answer summaries, sitemap, and prerender routes (289 routes).
+- [x] Verify all 21 article paragraphs, seven sections, five FAQs, links, metadata, photo, blog listing, and desktop/mobile reading; build OK; left unpublished. The suggested sponsor and loneliness articles do not exist, so those links were omitted and two related existing recovery articles are linked instead.
+
+## Previous task
 ## Support Team for a Loved One With Addiction (2026-11-30)
 - [x] Add the complete November 30 article, five FAQs, and an adults-only photo.
 - [x] Register the article in blog data, answer summaries, sitemap, and prerender routes (288 routes).

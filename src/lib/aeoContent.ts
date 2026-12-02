@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "asking-for-help-in-recovery": {
+    eyebrow: "Article answer",
+    title: "How do you start asking for help in recovery?",
+    answer: "Start before a crisis by making short practice calls to a sponsor, trusted sober friend, counselor, or someone from your support group. Use a simple script, be honest about how you are doing, and treat texts, rides, and quiet company as real help. Regular contact breaks the isolation in which addiction thrives and makes it easier to reach out when a craving or difficult day arrives.",
+    bullets: [
+      "Call when things are calm so reaching out becomes a familiar habit.",
+      "Use a simple opening such as asking whether the person has two minutes.",
+      "Say what is actually happening instead of waiting for a polished speech.",
+      "Reach out at the first warning sign rather than after a relapse.",
+    ],
+    nextSteps: [
+      "Choose one name from your recovery support list and make a practice call today.",
+      "Keep a short list of supportive people available before you urgently need it.",
+      "Families can model the same behavior by contacting a support group, therapist, or interventionist.",
+    ],
+    links: [
+      { label: "People, Places, and Things in Recovery", href: "/blog/people-places-and-things-in-recovery" },
+      { label: "Build a Family Support Team", href: "/blog/support-team-for-a-loved-one-with-addiction" },
+      { label: "Talk to a professional interventionist", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "support-team-for-a-loved-one-with-addiction": {
     eyebrow: "Article answer",
     title: "How do you build a support team for a loved one with addiction?",
