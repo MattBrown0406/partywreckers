@@ -1,6 +1,10 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { articleImageExists } from "./article-image-validation.mjs";
+
+const assetsDir = fileURLToPath(new URL("../src/assets/", import.meta.url));
 
 // Run after prerender. An optional output directory also permits baseline regression checks.
 // Ignore npm passthrough flags and their values (e.g. `npm run build:dev -- --config foo.ts`)
@@ -35,7 +39,7 @@ for (const route of routes) {
         assert(typeof value === "string" && value.startsWith("https://"), `${route}: Article image must be absolute HTTPS`);
         const image = new URL(value);
         if (image.origin === "https://partywreckers.com") {
-          assert(fs.existsSync(path.join(dist, image.pathname)), `${route}: missing local Article image`);
+          assert(articleImageExists(image, dist, assetsDir), `${route}: missing local Article image or hosted image pointer`);
         }
         articleImages++;
       }
