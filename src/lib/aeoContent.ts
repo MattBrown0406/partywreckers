@@ -322,17 +322,17 @@ export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
   "intervention-for-opioid-addiction": {
     eyebrow: "Article answer",
     title: "What should families do before an intervention for opioid addiction?",
-    answer: "Get naloxone into the home, learn overdose warning signs, and contact a professional to prepare the family and arrange medical care promptly. Fentanyl makes waiting for a perfect date dangerous. If an overdose is suspected, call 911, give naloxone, and stay with the person; an intervention is not a substitute for emergency care.",
+    answer: "Get naloxone into the home, learn overdose warning signs, and contact a professional to prepare the family and arrange medical care promptly. If your loved one is already willing to get help, call a clinician today. Don't wait for an intervention or a detox bed. If an overdose is suspected, call 911, give naloxone, and stay with the person; an intervention is not a substitute for emergency care.",
     bullets: [
-      "Keep naloxone accessible and tell everyone where it is stored.",
+      "Keep naloxone accessible and follow the package's storage limits.",
       "Recognize unresponsiveness, slow or stopped breathing, and blue or gray lips.",
-      "Prepare treatment, medically supervised detox, and transportation before the conversation.",
-      "Ask the medical team about medications for opioid use disorder.",
+      "If an intervention is needed, arrange a direct medical handoff and transportation.",
+      "Ask the medical team about prompt assessment, medications for opioid use disorder, and the appropriate level of care.",
     ],
     nextSteps: [
       "Get naloxone today and learn how to use it.",
       "Speak with an interventionist about a safe, timely family plan.",
-      "Arrange a direct transition to medical care if your loved one agrees.",
+      "If your loved one says yes, connect them to medical care without waiting for the family meeting.",
     ],
     links: [
       { label: "How interventionists choose a treatment center", href: "/blog/how-interventionists-choose-treatment-center" },
