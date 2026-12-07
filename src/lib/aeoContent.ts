@@ -319,6 +319,26 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "intervention-for-opioid-addiction": {
+    eyebrow: "Article answer",
+    title: "What should families do before an intervention for opioid addiction?",
+    answer: "Get naloxone into the home, learn overdose warning signs, and contact a professional to prepare the family and arrange medical care promptly. Fentanyl makes waiting for a perfect date dangerous. If an overdose is suspected, call 911, give naloxone, and stay with the person; an intervention is not a substitute for emergency care.",
+    bullets: [
+      "Keep naloxone accessible and tell everyone where it is stored.",
+      "Recognize unresponsiveness, slow or stopped breathing, and blue or gray lips.",
+      "Prepare treatment, medically supervised detox, and transportation before the conversation.",
+      "Ask the medical team about medications for opioid use disorder.",
+    ],
+    nextSteps: [
+      "Get naloxone today and learn how to use it.",
+      "Speak with an interventionist about a safe, timely family plan.",
+      "Arrange a direct transition to medical care if your loved one agrees.",
+    ],
+    links: [
+      { label: "How interventionists choose a treatment center", href: "/blog/how-interventionists-choose-treatment-center" },
+      { label: "Reach out to Matt's team", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "asking-for-help-in-recovery": {
     eyebrow: "Article answer",
     title: "How do you start asking for help in recovery?",

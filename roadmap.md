@@ -1,4 +1,10 @@
 # Current task
+## Intervention for Opioid Addiction (2026-12-06)
+- [x] Add the complete December 6 article, five FAQs, and an adults-only photo.
+- [x] Register the article in blog data, answer summaries, sitemap, and prerender routes (290 routes).
+- [x] Verify all 37 article content blocks, five FAQs, related-article navigation, contact and podcast links, canonical, description, FAQ schema, photo, and desktop/current/mobile reading; build OK; left unpublished. The suggested intervention-cost article does not exist, so its link was omitted; the treatment-center link uses the existing article's correct address. Deployment-output validation requires dist, unavailable in the sandbox.
+
+## Previous task
 ## Asking for Help in Recovery (2026-12-01)
 - [x] Add the complete December 1 article, five FAQs, and an adults-only photo.
 - [x] Register the article in blog data, answer summaries, sitemap, and prerender routes (289 routes).

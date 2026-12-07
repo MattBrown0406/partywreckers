@@ -1,3 +1,4 @@
+import blogImageOpioidIntervention from "@/assets/blog-intervention-for-opioid-addiction.jpg.asset.json";
 import blogImageAskingForHelp from "@/assets/blog-asking-for-help-in-recovery.jpg";
 import blogImageSupportTeam from "@/assets/blog-support-team-for-loved-one.jpg";
 import blogImagePeoplePlacesThings from "@/assets/blog-people-places-and-things-in-recovery.jpg";
@@ -188,6 +189,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "intervention-for-opioid-addiction",
+    title: "Fentanyl Changed the Clock: What an Intervention for Opioid Addiction Looks Like Now",
+    date: "December 6, 2026",
+    image: blogImageOpioidIntervention.url,
+    imageAlt: "Two concerned parents planning an opioid intervention with a professional, with a naloxone kit on the kitchen table",
+    excerpt: "Fentanyl changed how fast families must act. Interventionist Matt Brown explains what an intervention for opioid addiction looks like now and what to do first.",
+    category: "Intervention"
+  },
   {
     id: "asking-for-help-in-recovery",
     title: "Asking for Help in Recovery: The Phone That Weighed 500 Pounds",
