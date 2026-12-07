@@ -1,3 +1,4 @@
+import blogImageProfessionalIntervention from "@/assets/blog-intervention-for-a-professional.jpg.asset.json";
 import blogImageOpioidIntervention from "@/assets/blog-intervention-for-opioid-addiction.jpg.asset.json";
 import blogImageAskingForHelp from "@/assets/blog-asking-for-help-in-recovery.jpg";
 import blogImageSupportTeam from "@/assets/blog-support-team-for-loved-one.jpg";
@@ -189,6 +190,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "intervention-for-a-professional",
+    title: "Intervention for a Professional: \"I Can't Just Disappear for 30 Days\"",
+    date: "December 7, 2026",
+    image: blogImageProfessionalIntervention.url,
+    imageAlt: "A young professional in a loosened tie sits worried at his home office desk at dawn while his wife waits in the doorway with a packed bag",
+    excerpt: "Planning an intervention for a professional who says work comes first? Interventionist Matt Brown explains how to answer career fears and get them to treatment.",
+    category: "Intervention"
+  },
   {
     id: "intervention-for-opioid-addiction",
     title: "Fentanyl Changed the Clock: What an Intervention for Opioid Addiction Looks Like Now",

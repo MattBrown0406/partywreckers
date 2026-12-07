@@ -1,4 +1,10 @@
 # Current task
+## Intervention for a Professional (2026-12-07)
+- [x] Add the complete December 7 article, five FAQs, and an adults-only photo.
+- [x] Register the article in blog data, answer summaries, sitemap, and prerender routes (291 routes).
+- [x] Verify all document blocks, five FAQs, both related-article links, contact links, canonical, description, FAQ schema, photo, blog listing, and desktop/mobile reading; left unpublished.
+
+## Previous task
 ## Intervention for Opioid Addiction (2026-12-06)
 - [x] Add the complete December 6 article, five FAQs, and an adults-only photo.
 - [x] Register the article in blog data, answer summaries, sitemap, and prerender routes (290 routes).

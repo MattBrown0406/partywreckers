@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "intervention-for-a-professional": {
+    eyebrow: "Article answer",
+    title: "Will an intervention for a professional ruin their career?",
+    answer: "Usually, no. Untreated addiction is what ruins careers. Many professionals take medical leave for treatment and return to work, and the bigger risk is almost always the DUI, the mistake on the job, or the complaint that forces the issue on someone else's terms. The goal is to make treatment feel like protecting the career, not ending it.",
+    bullets: [
+      "Answer the work question first: know who covers the caseload, patients, or clients for 30 days.",
+      "Job-protected leave, professional assistance programs, and EAPs may apply; rules vary by state, employer, and license.",
+      "Expect negotiation, stay kind and calm, and keep coming back to the plan that's already in place.",
+      "Have the bag packed and the travel booked before the conversation starts.",
+    ],
+    nextSteps: [
+      "Line up treatment and sketch a leave plan before anyone says a word.",
+      "Check with HR, the relevant assistance program, or an employment attorney about your specific situation.",
+      "Speak with an interventionist about coverage, timing, and who should be in the room.",
+    ],
+    links: [
+      { label: "High-functioning alcoholic intervention", href: "/blog/high-functioning-alcoholic-intervention" },
+      { label: "Intervention objections: \"I'll go Monday\"", href: "/blog/intervention-objections-ill-go-monday" },
+      { label: "Reach out to Matt's team", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "intervention-for-opioid-addiction": {
     eyebrow: "Article answer",
     title: "What should families do before an intervention for opioid addiction?",
