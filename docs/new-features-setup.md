@@ -121,6 +121,12 @@ listener gave one; otherwise "A listener". Delete removes the question and its r
 
 ## Lead-forwarding job (drain-spine-outbox)
 
+**Update (December 8, 2026):** leads are now sent to the hub the moment they're queued
+(`supabase/functions/_shared/spineSend.ts`), so they no longer depend on this job or its Vault
+secret. The job below still runs as a backup when the Vault secret exists. Each new lead also
+sends up to 10 older unsent ones, so a backlog clears on its own. The only setting required is
+the `HUB_INGEST_KEY` secret.
+
 The function now only runs for callers holding a service-level key. The scheduled
 pg_cron job (migration `20260622231811`) sends `Bearer <Vault secret SUPABASE_SERVICE_ROLE_KEY>`,
 so **that Vault secret must exist** (Project Settings → Vault). If it doesn't, the

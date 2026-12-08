@@ -89,7 +89,7 @@ serve(async (req) => {
 
   const { data: rows, error: fetchError } = await supabase
     .from("spine_outbox")
-    .select("id, event_name, payload, status, attempts")
+    .select("id, event_name, payload, status, attempts, created_at")
     .or(`status.eq.pending,and(status.eq.failed,attempts.lt.${MAX_ATTEMPTS})`)
     .order("created_at", { ascending: true })
     .limit(BATCH_SIZE);
@@ -133,7 +133,8 @@ serve(async (req) => {
           Authorization: `Bearer ${hubKey}`,
           "Idempotency-Key": `partywreckers-spine-${row.id}`,
         },
-        body: JSON.stringify({ event: row.event_name, ...row.payload }),
+        // occurred_at = when the lead arrived, so a resend can't be counted twice at the hub.
+        body: JSON.stringify({ event: row.event_name, ...row.payload, occurred_at: row.payload?.occurred_at ?? row.created_at }),
         signal: AbortSignal.timeout(HUB_TIMEOUT_MS),
       });
       if (resp.ok) {
