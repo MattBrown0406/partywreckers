@@ -501,6 +501,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://partywreckers.com/blog/intervention-for-a-young-adult</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://partywreckers.com/blog/intervention-for-opioid-addiction</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

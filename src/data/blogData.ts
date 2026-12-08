@@ -1,3 +1,4 @@
+import blogImageYoungAdultIntervention from "@/assets/blog-intervention-for-a-young-adult.jpg.asset.json";
 import blogImageProfessionalIntervention from "@/assets/blog-intervention-for-a-professional.jpg.asset.json";
 import blogImageOpioidIntervention from "@/assets/blog-intervention-for-opioid-addiction.jpg.asset.json";
 import blogImageAskingForHelp from "@/assets/blog-asking-for-help-in-recovery.jpg";
@@ -190,6 +191,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "intervention-for-a-young-adult",
+    title: "Intervention for a Young Adult: \"He's Only Home Until January\"",
+    date: "December 8, 2026",
+    image: blogImageYoungAdultIntervention.url,
+    imageAlt: "A worried mother makes a phone call from her parked car in a snowy driveway while her college-age son stands in a lit upstairs window of the house",
+    excerpt: "Your young adult is home for winter break and something's off. Interventionist Matt Brown on planning an intervention for a young adult before January.",
+    category: "Intervention"
+  },
   {
     id: "intervention-for-a-professional",
     title: "Intervention for a Professional: \"I Can't Just Disappear for 30 Days\"",

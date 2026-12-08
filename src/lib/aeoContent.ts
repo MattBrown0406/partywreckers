@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "intervention-for-a-young-adult": {
+    eyebrow: "Article answer",
+    title: "Is winter break a good time for an intervention for a young adult?",
+    answer: "Yes. Winter break gives families three things they rarely get with a young adult: time, proximity, and a natural pause. The semester is over and the next one hasn't started, so treatment doesn't mean \"dropping out.\" It just means not going back yet. In a few weeks, that window closes.",
+    bullets: [
+      "Get the parents on the same page before the intervention, even if you're divorced.",
+      "Line up a treatment program built for young adults, with real peers and academic or life-skills support.",
+      "Decide ahead of time what changes if they say no, write it down, and make sure every adult will hold it.",
+      "Don't argue about the label. Talk about what you've actually seen.",
+    ],
+    nextSteps: [
+      "Write down the pattern you've noticed over break.",
+      "Speak with an interventionist about young adult programs and who should be in the room.",
+      "Ask your young adult to sign a release on day one of treatment so the center can update you.",
+    ],
+    links: [
+      { label: "Intervention objections: \"I'll go Monday\"", href: "/blog/intervention-objections-ill-go-monday" },
+      { label: "How to choose an interventionist", href: "/blog/how-to-choose-an-interventionist" },
+      { label: "Reach out to Matt's team", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "intervention-for-a-professional": {
     eyebrow: "Article answer",
     title: "Will an intervention for a professional ruin their career?",
