@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "intervention-for-meth-addiction": {
+    eyebrow: "Article answer",
+    title: "How is an intervention for meth addiction different?",
+    answer: "An intervention for meth addiction is different because timing, safety, and the person's mental state matter more than almost anything else. Meth runs can mean days without sleep, paranoia, and agitation. The conversation has to happen in a calmer window, with a safety plan already in place.",
+    bullets: [
+      "The best time is after the person has slept and eaten, usually early in the day, before they've used again.",
+      "Keep the room smaller, with fewer people and calmer voices.",
+      "Line up treatment that understands stimulants and mental health.",
+      "If your loved one is hallucinating or making threats, call 911, or call or text 988. The intervention can wait.",
+    ],
+    nextSteps: [
+      "Write down what you've seen: dates, behaviors, sleep patterns.",
+      "Put 911 and 988 in your phone where you can find them fast.",
+      "Call someone who does this for a living, before the next run, not during it.",
+    ],
+    links: [
+      { label: "How interventionists choose a treatment center", href: "/blog/how-interventionists-choose-treatment-center" },
+      { label: "What to expect when you call an interventionist", href: "/blog/what-to-expect-when-you-call-an-interventionist" },
+      { label: "Reach out to Matt's team", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "intervention-for-benzodiazepine-addiction": {
     eyebrow: "Article answer",
     title: "Why is an intervention for benzodiazepine addiction different?",

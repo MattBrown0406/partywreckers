@@ -1,3 +1,4 @@
+import blogImageMethIntervention from "@/assets/blog-intervention-for-meth-addiction.jpg.asset.json";
 import blogImageBenzoIntervention from "@/assets/blog-intervention-for-benzodiazepine-addiction.jpg.asset.json";
 import blogImageYoungAdultIntervention from "@/assets/blog-intervention-for-a-young-adult.jpg.asset.json";
 import blogImageProfessionalIntervention from "@/assets/blog-intervention-for-a-professional.jpg.asset.json";
@@ -192,6 +193,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "intervention-for-meth-addiction",
+    title: "Intervention for Meth Addiction: When He Hasn't Slept in Three Days",
+    date: "December 10, 2026",
+    image: blogImageMethIntervention.url,
+    imageAlt: "An exhausted young man in a grey hoodie sits with his eyes lowered over a plate of scrambled eggs at a kitchen table while his mother watches him quietly, aluminum foil peeling back from the window behind them",
+    excerpt: "Planning an intervention for meth addiction? Interventionist Matt Brown explains timing, safety, paranoia, and what families must do differently with meth.",
+    category: "Intervention"
+  },
   {
     id: "intervention-for-benzodiazepine-addiction",
     title: "Intervention for Benzodiazepine Addiction: \"But My Doctor Prescribed It\"",
