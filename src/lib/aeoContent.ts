@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "intervention-for-benzodiazepine-addiction": {
+    eyebrow: "Article answer",
+    title: "Why is an intervention for benzodiazepine addiction different?",
+    answer: "An intervention for benzodiazepine addiction is different because the drug itself makes quitting medically risky. Stopping benzos suddenly can cause seizures, so the plan has to start with medical detox, not willpower. A prescription doesn't rule out addiction.",
+    bullets: [
+      "Line up a treatment bed with medically supervised benzodiazepine detox before the intervention.",
+      "Don't argue about the prescription. Talk about what you've seen.",
+      "Don't flush, dump, or ration the pills yourself. Abruptly stopping can trigger seizures.",
+      "Benzos mixed with alcohol or opioids raise the risk of overdose fast.",
+    ],
+    nextSteps: [
+      "Write down what you've seen, with dates.",
+      "Learn the overdose signs and call 911 right away if you see them.",
+      "Call a professional interventionist who has done benzo cases before.",
+    ],
+    links: [
+      { label: "How interventionists choose a treatment center", href: "/blog/how-interventionists-choose-treatment-center" },
+      { label: "What to expect when you call an interventionist", href: "/blog/what-to-expect-when-you-call-an-interventionist" },
+      { label: "Reach out to Matt's team", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "intervention-for-a-young-adult": {
     eyebrow: "Article answer",
     title: "Is winter break a good time for an intervention for a young adult?",

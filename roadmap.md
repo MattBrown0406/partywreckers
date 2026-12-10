@@ -1,4 +1,10 @@
 # Current task
+## Intervention for Benzodiazepine Addiction (2026-12-09)
+- [x] Add the complete December 9 article, five FAQs, and an adults-only photo.
+- [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.
+- [x] Verified all 54 document blocks, five FAQs, related links, contact links, canonical, description, FAQ schema, photo, blog listing, and desktop/mobile reading; left unpublished. No intervention-letter article exists, so that link is omitted.
+
+## Previous task
 ## Intervention for a Young Adult (2026-12-08)
 - [x] Add the complete December 8 article, five FAQs, and an adults-only photo.
 - [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.

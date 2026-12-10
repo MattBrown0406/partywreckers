@@ -1,3 +1,4 @@
+import blogImageBenzoIntervention from "@/assets/blog-intervention-for-benzodiazepine-addiction.jpg.asset.json";
 import blogImageYoungAdultIntervention from "@/assets/blog-intervention-for-a-young-adult.jpg.asset.json";
 import blogImageProfessionalIntervention from "@/assets/blog-intervention-for-a-professional.jpg.asset.json";
 import blogImageOpioidIntervention from "@/assets/blog-intervention-for-opioid-addiction.jpg.asset.json";
@@ -191,6 +192,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "intervention-for-benzodiazepine-addiction",
+    title: "Intervention for Benzodiazepine Addiction: \"But My Doctor Prescribed It\"",
+    date: "December 9, 2026",
+    image: blogImageBenzoIntervention.url,
+    imageAlt: "A woman at a kitchen table rests her hand on a prescription pill bottle she has pushed toward a man listening across from her, a glass of white wine on the counter behind them",
+    excerpt: "Planning an intervention for benzodiazepine addiction? Interventionist Matt Brown explains why benzos are different, why cold turkey is risky, and what to do.",
+    category: "Intervention"
+  },
   {
     id: "intervention-for-a-young-adult",
     title: "Intervention for a Young Adult: \"He's Only Home Until January\"",
