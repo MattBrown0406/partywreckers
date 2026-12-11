@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "when-your-mom-drinks-too-much": {
+    eyebrow: "Article answer",
+    title: "What should you do if your mom drinks too much?",
+    answer: "Don't confront her in the middle of the celebration. The holidays will show you the problem clearly, but they're the worst setting to solve it. Use what you see this season to start a quiet plan with the rest of your family instead.",
+    bullets: [
+      "The clearest signs come down to hiding, changing, and needing.",
+      "She doesn't need to be falling-down drunk. A high-functioning alcoholic mother is still an alcoholic mother.",
+      "A mother's drinking reshapes everyone around her, and the whole family reorganizes itself around keeping the peace.",
+      "Alcohol withdrawal can be medically dangerous for daily drinkers. Getting sober should involve a doctor or a medical detox.",
+    ],
+    nextSteps: [
+      "Write down what you see. Dates, details, specific moments.",
+      "Talk to one ally first. A sibling, her spouse, an aunt.",
+      "Get support for yourself. Al-Anon, a family therapist, or a call with an interventionist.",
+    ],
+    links: [
+      { label: "Getting through to the high-functioning alcoholic", href: "/blog/high-functioning-alcoholic-intervention" },
+      { label: "Why medical detox matters", href: "/blog/medical-detox-matters" },
+      { label: "Reach out to Matt's team", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "intervention-for-meth-addiction": {
     eyebrow: "Article answer",
     title: "How is an intervention for meth addiction different?",

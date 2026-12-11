@@ -1,3 +1,4 @@
+import blogImageMomDrinks from "@/assets/blog-when-your-mom-drinks-too-much.jpg.asset.json";
 import blogImageMethIntervention from "@/assets/blog-intervention-for-meth-addiction.jpg.asset.json";
 import blogImageBenzoIntervention from "@/assets/blog-intervention-for-benzodiazepine-addiction.jpg.asset.json";
 import blogImageYoungAdultIntervention from "@/assets/blog-intervention-for-a-young-adult.jpg.asset.json";
@@ -193,6 +194,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "when-your-mom-drinks-too-much",
+    title: "When Your Mom Drinks Too Much: The Coffee Mug at Christmas",
+    date: "December 11, 2026",
+    image: blogImageMomDrinks.url,
+    imageAlt: "An oversized snowman Christmas mug with a ring of red wine at its rim sits on a kitchen counter while a young woman in a cream sweater watches it from the doorway with her arms crossed, a lit Christmas tree behind her",
+    excerpt: "Worried your mom drinks too much? Interventionist Matt Brown shares the signs, how a mother's drinking affects the family, and what to do this holiday season.",
+    category: "Family Support"
+  },
   {
     id: "intervention-for-meth-addiction",
     title: "Intervention for Meth Addiction: When He Hasn't Slept in Three Days",

@@ -1,4 +1,10 @@
 # Current task
+## When Your Mom Drinks Too Much (2026-12-11)
+- [x] Add the complete December 11 article, five FAQs, and an adults-only photo.
+- [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.
+- [x] Verified all 47 document blocks, five FAQs, related links, contact links, canonical, description, FAQ schema, photo, blog listing, and desktop/mobile reading; left unpublished. No "High-Functioning Alcoholic Parent" article exists, so that link uses the existing high-functioning alcoholic article.
+
+## Previous task
 ## Intervention for Benzodiazepine Addiction (2026-12-09)
 - [x] Add the complete December 9 article, five FAQs, and an adults-only photo.
 - [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.
