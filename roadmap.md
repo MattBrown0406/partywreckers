@@ -1,4 +1,10 @@
 # Current task
+## How a Sibling's Addiction Affects Your Marriage (2026-12-12)
+- [x] Add the complete December 12 article, five FAQs, and an adults-only photo.
+- [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.
+- [x] Verified all 41 document blocks, five FAQs, related links, contact links, canonical, FAQ schema, photo, blog listing, and desktop/mobile reading; left unpublished. No intervention-letter article exists, so that link is omitted.
+
+## Previous task
 ## When Your Mom Drinks Too Much (2026-12-11)
 - [x] Add the complete December 11 article, five FAQs, and an adults-only photo.
 - [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.

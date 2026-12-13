@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "how-a-siblings-addiction-affects-your-marriage": {
+    eyebrow: "Article answer",
+    title: "How does a sibling's addiction affect your marriage?",
+    answer: "A sibling's addiction affects your marriage by quietly pulling time, money, attention, and trust away from your spouse and toward the crisis. It rarely shows up as one big fight. It shows up as a hundred small withdrawals.",
+    bullets: [
+      "You feel caught because you're loyal to two families at once: the one you grew up in and the one you chose.",
+      "Your spouse isn't the enemy, and your sibling isn't the enemy, either. The addiction is.",
+      "Secrets about a sibling's addiction often do more damage to a marriage than the addiction itself.",
+      "You're allowed to love your sibling and protect your marriage at the same time.",
+    ],
+    nextSteps: [
+      "Talk when nobody's in crisis. Not at 1 a.m. Not right after a phone call.",
+      "Make money decisions together, in advance.",
+      "Define what an emergency is, and decide together when the phone gets answered.",
+    ],
+    links: [
+      { label: "How addiction affects siblings", href: "/blog/how-addiction-affects-siblings" },
+      { label: "Intervention for a spouse", href: "/blog/intervention-for-a-spouse" },
+      { label: "Reach out to Freedom Interventions", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "when-your-mom-drinks-too-much": {
     eyebrow: "Article answer",
     title: "What should you do if your mom drinks too much?",

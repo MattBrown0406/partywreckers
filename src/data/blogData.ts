@@ -1,3 +1,4 @@
+import blogImageSiblingMarriage from "@/assets/blog-how-a-siblings-addiction-affects-your-marriage.jpg.asset.json";
 import blogImageMomDrinks from "@/assets/blog-when-your-mom-drinks-too-much.jpg.asset.json";
 import blogImageMethIntervention from "@/assets/blog-intervention-for-meth-addiction.jpg.asset.json";
 import blogImageBenzoIntervention from "@/assets/blog-intervention-for-benzodiazepine-addiction.jpg.asset.json";
@@ -194,6 +195,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "how-a-siblings-addiction-affects-your-marriage",
+    title: "How a Sibling's Addiction Affects Your Marriage: The Phone on the Nightstand",
+    date: "December 12, 2026",
+    image: blogImageSiblingMarriage.url,
+    imageAlt: "A phone glows face-down on a nightstand in a dark bedroom while a woman propped on one elbow reaches hesitantly toward it and her husband lies awake beside her, staring at the ceiling",
+    excerpt: "Is your sibling's addiction affecting your marriage? Interventionist Matt Brown on late-night calls, hidden money, and how to protect your spouse and family.",
+    category: "Family Support"
+  },
   {
     id: "when-your-mom-drinks-too-much",
     title: "When Your Mom Drinks Too Much: The Coffee Mug at Christmas",
