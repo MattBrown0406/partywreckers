@@ -112,10 +112,21 @@ const Episodes = () => {
   const filteredEpisodes = useMemo(() => {
     let episodes = categorizedEpisodes;
 
-    // Filter by search query
-    if (searchQuery.trim()) {
-      const query = searchQuery.toLowerCase();
-      episodes = episodes.filter(ep => getEpisodeSearchText(ep).includes(query));
+    const query = searchQuery.trim().toLowerCase();
+    if (query) {
+      // Use the feed number, not the list index: numbers can repeat or skip.
+      const lookup = query.match(/^(?:ep(?:isode)?\.?\s*#?|#)\s*(\d+)\b/);
+      const number = Number(lookup?.[1] ?? query);
+      const keywords = query.slice(lookup?.[0].length ?? 0).trim();
+      const terms = keywords.match(/[\p{L}\p{N}]+/gu) ?? [keywords];
+      episodes = episodes.filter(ep => {
+        const text = getEpisodeSearchText(ep);
+        const matchesNumber = number > 0 && ep.episodeNumber === number;
+        if (lookup && !matchesNumber) return false;
+        // Bare numbers may also refer to a year or a statistic in a title.
+        if (/^\d+$/.test(query)) return matchesNumber || text.includes(query);
+        return terms.every(term => text.includes(term));
+      });
     }
 
     if (selectedTopic) {
@@ -345,7 +356,7 @@ const Episodes = () => {
                     <Input
                       type="text"
                       aria-label="Search episodes"
-                      placeholder="Search episodes by topic, fear, family pattern, or question..."
+                      placeholder="Guest, topic or EP #..."
                       value={searchQuery}
                       onChange={(e) => setSearchQuery(e.target.value)}
                       className="pl-10 pr-10 h-12 text-base"
