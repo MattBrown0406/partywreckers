@@ -1,3 +1,4 @@
+import blogImageSiblingsKids from "@/assets/blog-worried-about-my-siblings-kids.jpg.asset.json";
 import blogImageSiblingMarriage from "@/assets/blog-how-a-siblings-addiction-affects-your-marriage.jpg.asset.json";
 import blogImageMomDrinks from "@/assets/blog-when-your-mom-drinks-too-much.jpg.asset.json";
 import blogImageMethIntervention from "@/assets/blog-intervention-for-meth-addiction.jpg.asset.json";
@@ -195,6 +196,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "worried-about-my-siblings-kids",
+    title: "Worried About My Sibling's Kids: The Car Seat in the Back of Her Car",
+    date: "December 13, 2026",
+    image: blogImageSiblingsKids.url,
+    imageAlt: "A woman in an olive jacket stands with her arms folded beside a silver sedan in a wet grocery store parking lot, looking anxiously toward the store, an empty car seat visible through the rear window",
+    excerpt: "Worried about your sibling's kids because of their addiction? Interventionist Matt Brown on the warning signs, being the safe adult, and when to step in.",
+    category: "Family Support"
+  },
   {
     id: "how-a-siblings-addiction-affects-your-marriage",
     title: "How a Sibling's Addiction Affects Your Marriage: The Phone on the Nightstand",

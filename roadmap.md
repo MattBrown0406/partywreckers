@@ -1,4 +1,10 @@
 # Current task
+## Worried About My Sibling's Kids (2026-12-13)
+- [x] Add the complete December 13 article, five FAQs, and a photo with no children.
+- [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.
+- [x] Verified all 41 document blocks, five FAQs, related links, contact links, canonical, description, FAQ schema, photo, blog listing, and desktop/mobile reading; left unpublished. No "Should My Kids Be Around an Addicted Family Member" article exists, so that link is omitted.
+
+## Previous task
 ## How a Sibling's Addiction Affects Your Marriage (2026-12-12)
 - [x] Add the complete December 12 article, five FAQs, and an adults-only photo.
 - [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.

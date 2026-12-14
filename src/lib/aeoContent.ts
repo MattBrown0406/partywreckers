@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "worried-about-my-siblings-kids": {
+    eyebrow: "Article answer",
+    title: "Is it your place to worry about your sibling's kids?",
+    answer: "Yes. When a parent is in active addiction, the children have the least power in the house and the fewest words for what's happening. Aunts, uncles, and grandparents are often the only adults close enough to notice and safe enough to help.",
+    bullets: [
+      "Look for patterns, not one bad day: driving with the kids after drinking or using, young children left alone, or older kids doing the parenting.",
+      "If a child is in danger right now, call 911. If you're unsure, the Childhelp National Child Abuse Hotline (1-800-422-4453) can talk it through with you 24/7.",
+      "Kids in addicted homes live with constant unpredictability, so one adult who shows up when they say they will can be a lifeline.",
+      "Your sibling can be furious with you and the kids can be safe. Both can be true.",
+    ],
+    nextSteps: [
+      "Keep showing up, and tell the kids it isn't their fault.",
+      "Pick a sober moment and be specific instead of using labels.",
+      "Get on the same page with the other parent and the grandparents. One family, one message.",
+    ],
+    links: [
+      { label: "Family roles in addiction", href: "/blog/family-roles-in-addiction-hero-scapegoat-lost-child" },
+      { label: "The parentified child in an addicted family", href: "/blog/parentified-child-addiction-family" },
+      { label: "Reach out to Freedom Interventions", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "how-a-siblings-addiction-affects-your-marriage": {
     eyebrow: "Article answer",
     title: "How does a sibling's addiction affect your marriage?",
