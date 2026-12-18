@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "overfunctioning-in-families-with-addiction": {
+    eyebrow: "Article answer",
+    title: "What is overfunctioning in families with addiction?",
+    answer: "Overfunctioning is when one person in the family takes on responsibilities that belong to someone else, usually the person who's drinking or using. The more one person does, the less the other has to do. It's a pattern, not a character flaw, and it almost always starts out of love and fear.",
+    bullets: [
+      "It shows up in small, reasonable-looking ways: waking them up for work, tracking their court dates, appointments and bills, filling out their paperwork.",
+      "Overfunctioning keeps addiction going by absorbing the consequences that would otherwise signal something is wrong.",
+      "The overfunctioning parent or spouse is usually the most tired person in the house, the most resentful, and the least likely to admit either one.",
+      "Stepping back isn't the same as walking away. You can stay in the relationship and still stop doing their job for them.",
+    ],
+    nextSteps: [
+      "Write down everything you do for them in a normal week.",
+      "Pick one thing to hand back. Not ten. One.",
+      "Say it ahead of time, and if they miss it, don't swoop in.",
+    ],
+    links: [
+      { label: "How families accidentally fuel addiction", href: "/blog/enabling-addiction-families" },
+      { label: "Enabling vs. supporting: a boundary blueprint", href: "/blog/enabling-vs-supporting-boundaries" },
+      { label: "Reach out to Freedom Interventions", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "worried-about-my-siblings-kids": {
     eyebrow: "Article answer",
     title: "Is it your place to worry about your sibling's kids?",

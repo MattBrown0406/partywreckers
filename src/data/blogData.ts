@@ -1,3 +1,4 @@
+import blogImageOverfunctioning from "@/assets/blog-overfunctioning-in-families-with-addiction.jpg.asset.json";
 import blogImageSiblingsKids from "@/assets/blog-worried-about-my-siblings-kids.jpg.asset.json";
 import blogImageSiblingMarriage from "@/assets/blog-how-a-siblings-addiction-affects-your-marriage.jpg.asset.json";
 import blogImageMomDrinks from "@/assets/blog-when-your-mom-drinks-too-much.jpg.asset.json";
@@ -196,6 +197,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "overfunctioning-in-families-with-addiction",
+    title: "Overfunctioning in Families With Addiction: Whose Calendar Is It?",
+    date: "December 18, 2026",
+    image: blogImageOverfunctioning.url,
+    imageAlt: "A mother at a kitchen table studies a crowded calendar on her phone beside a handwritten planner, while her adult son leans back in his chair across the table and looks out the window",
+    excerpt: "Overfunctioning in families with addiction feels like love but keeps the cycle going. Interventionist Matt Brown shows how to hand responsibility back.",
+    category: "Family Support"
+  },
   {
     id: "worried-about-my-siblings-kids",
     title: "Worried About My Sibling's Kids: The Car Seat in the Back of Her Car",
