@@ -1,12 +1,13 @@
 import { Phone } from "lucide-react";
 import HelpRequestForm from "@/components/HelpRequestForm";
 import BookCallButton from "@/components/BookCallButton";
+import MondayMeetingInvite from "@/components/MondayMeetingInvite";
 import { useCurrentArticle } from "@/lib/articleContext";
 import { SITE_PHONE_DISPLAY, SITE_PHONE_HREF } from "@/lib/site";
 
 /**
- * "Is this happening in your family?" form shown at the end of every article (rendered
- * by the shared Footer). Requests carry the article's slug, so the admin report can show
+ * The end of every article (rendered by the shared Footer): the free Monday meeting first,
+ * then the "Is this happening in your family?" form. Requests carry the article's slug, so the admin report can show
  * which articles lead families to ask for help.
  */
 const ArticleHelpSection = () => {
@@ -16,7 +17,8 @@ const ArticleHelpSection = () => {
   return (
     <section aria-labelledby="article-help-heading" className="border-t border-border bg-secondary/30">
       <div className="container mx-auto max-w-5xl px-4 py-12 sm:py-16">
-        <div className="grid gap-8 md:grid-cols-[1fr_1.1fr] md:items-start">
+        <MondayMeetingInvite />
+        <div className="mt-10 grid gap-8 md:grid-cols-[1fr_1.1fr] md:items-start">
           <div>
             <h2 id="article-help-heading" className="text-2xl font-bold text-foreground sm:text-3xl">
               Is this happening in your family?

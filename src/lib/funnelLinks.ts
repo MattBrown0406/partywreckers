@@ -21,6 +21,7 @@ export const podcastLinks = {
 export const funnelLinks = {
   partyWreckersBridge: "/from-party-wreckers",
   familySquares: withTracking("https://soberhelpline.com/family-squares", "family_squares"),
+  familySquaresArticle: withTracking("https://soberhelpline.com/family-squares", "article_end_monday_meeting"),
   soberHelpline: withTracking("https://soberhelpline.com/start-here", "sober_helpline_start_here"),
   freedomStartHere: withTracking("https://freedominterventions.com/start-here", "freedom_start_here"),
   freedomConsult: withTracking("https://freedominterventions.com/?type=consultation#booking", "freedom_free_consult"),
