@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "resentment-toward-an-addicted-family-member": {
+    eyebrow: "Article answer",
+    title: "Why do families keep score with an addicted loved one?",
+    answer: "Families keep score because help given without limits slowly turns into debt. Every time you say yes to something you wanted to say no to, a little resentment gets written down. The ledger is what resentment looks like when it starts keeping receipts.",
+    bullets: [
+      "A person in active addiction cannot pay off the ledger, and reading it to them usually makes things worse.",
+      "Shame is fuel for addiction. A list of everything they've cost you lands as one more reason to use, not one more reason to stop.",
+      "You let go of resentment by changing what you give, not by pretending it doesn't matter.",
+      "Letting go of the ledger is not the same as letting go of the truth.",
+    ],
+    nextSteps: [
+      "Before you help, ask: \"Would I still give this if I knew I'd never be thanked?\"",
+      "Say the resentment out loud somewhere safe: Al-Anon, a family therapist, a family recovery coach, a trusted friend.",
+      "Trade the invoice for impact, and start your own recovery.",
+    ],
+    links: [
+      { label: "The roles every family hands out when addiction moves in", href: "/blog/family-roles-in-addiction-hero-scapegoat-lost-child" },
+      { label: "Enabling vs. supporting: a boundary blueprint", href: "/blog/enabling-vs-supporting-boundaries" },
+      { label: "Reach out to Freedom Interventions", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "overfunctioning-in-families-with-addiction": {
     eyebrow: "Article answer",
     title: "What is overfunctioning in families with addiction?",

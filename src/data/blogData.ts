@@ -1,3 +1,4 @@
+import blogImageResentmentLedger from "@/assets/blog-resentment-toward-an-addicted-family-member.jpg.asset.json";
 import blogImageOverfunctioning from "@/assets/blog-overfunctioning-in-families-with-addiction.jpg.asset.json";
 import blogImageSiblingsKids from "@/assets/blog-worried-about-my-siblings-kids.jpg.asset.json";
 import blogImageSiblingMarriage from "@/assets/blog-how-a-siblings-addiction-affects-your-marriage.jpg.asset.json";
@@ -197,6 +198,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "resentment-toward-an-addicted-family-member",
+    title: "After Everything I've Done for You: Resentment Toward an Addicted Family Member and the Ledger Nobody Can Pay",
+    date: "December 20, 2026",
+    image: blogImageResentmentLedger.url,
+    imageAlt: "A father in a flannel shirt rests his hand on a closed manila folder with a color-coded spreadsheet peeking out, looking down at it across a kitchen table from a man who listens with a mug of coffee",
+    excerpt: "Feeling resentment toward an addicted family member? Interventionist Matt Brown on why families keep score, what it costs, and how to put the ledger down.",
+    category: "Family Support"
+  },
   {
     id: "overfunctioning-in-families-with-addiction",
     title: "Overfunctioning in Families With Addiction: Whose Calendar Is It?",

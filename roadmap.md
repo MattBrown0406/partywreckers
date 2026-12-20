@@ -1,4 +1,14 @@
 # Current task
+## Resentment Toward an Addicted Family Member (2026-12-20)
+- [x] Add the complete December 20 article, five FAQs, and an adults-only photo.
+- [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.
+- [x] Verified all 37 document blocks, five FAQs, related links, contact links, canonical, description, FAQ schema, photo, blog listing, and desktop/mobile reading; left unpublished. No intervention-letter page address is known, so that link is omitted.
+
+## Database check (2026-12-20)
+- [x] Checked database pressure; report saved to Files.
+- [ ] Waiting on owner: approve or decline the move from Tiny to Mini, and the three background-job cleanups.
+
+# Previous task
 ## Overfunctioning in Families With Addiction (2026-12-18)
 - [x] Add the complete December 18 article, its four FAQs, and an adults-only photo.
 - [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.
