@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "staying-sober-between-christmas-and-new-years": {
+    eyebrow: "Article answer",
+    title: "Why is staying sober between Christmas and New Year's so hard?",
+    answer: "Staying sober between Christmas and New Year's is hard because the structure disappears right when the pressure peaks. Routines vanish, alcohol is everywhere, and the whole culture treats the week as one long party. For someone in early sobriety, that combination of boredom, freedom, and permission is a setup.",
+    bullets: [
+      "The best way to stay sober that week is to put structure back into it on purpose. Don't leave any day blank.",
+      "When you survive something hard, your guard drops. The finish line isn't December 25th.",
+      "Families help by keeping the house alcohol-light and supporting the recovery routine without policing it.",
+      "A relapse doesn't erase recovery, but hiding it can make it much worse. If there's any risk of overdose or dangerous withdrawal, get medical help immediately.",
+    ],
+    nextSteps: [
+      "Write down at least one thing for each day from the 26th to the 1st.",
+      "Get the leftover alcohol out of the house and find the extra holiday meetings now.",
+      "Decide your New Year's Eve plan in advance.",
+    ],
+    links: [
+      { label: "Relapse warning signs", href: "/blog/relapse-warning-signs" },
+      { label: "How to go to a party sober", href: "/blog/how-to-go-to-a-party-sober" },
+      { label: "Reach out to Freedom Interventions", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "resentment-toward-an-addicted-family-member": {
     eyebrow: "Article answer",
     title: "Why do families keep score with an addicted loved one?",

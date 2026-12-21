@@ -1,3 +1,4 @@
+import blogImageSoberWeek from "@/assets/blog-staying-sober-between-christmas-and-new-years.jpg.asset.json";
 import blogImageResentmentLedger from "@/assets/blog-resentment-toward-an-addicted-family-member.jpg.asset.json";
 import blogImageOverfunctioning from "@/assets/blog-overfunctioning-in-families-with-addiction.jpg.asset.json";
 import blogImageSiblingsKids from "@/assets/blog-worried-about-my-siblings-kids.jpg.asset.json";
@@ -198,6 +199,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "staying-sober-between-christmas-and-new-years",
+    title: "Staying Sober Between Christmas and New Year's: The Week Nobody Knows What Day It Is",
+    date: "December 21, 2026",
+    image: blogImageSoberWeek.url,
+    imageAlt: "A young man in a grey sweatshirt sits forward on the edge of a couch holding his phone and staring into the room, an unlit Christmas tree, a bag of torn wrapping paper and foil-covered leftovers behind him",
+    excerpt: "Staying sober between Christmas and New Year's is harder than the holidays themselves. An interventionist with 22 years sober shares how to get through it.",
+    category: "Recovery"
+  },
   {
     id: "resentment-toward-an-addicted-family-member",
     title: "After Everything I've Done for You: Resentment Toward an Addicted Family Member and the Ledger Nobody Can Pay",

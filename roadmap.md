@@ -1,4 +1,10 @@
 # Current task
+## Staying Sober Between Christmas and New Year's (2026-12-21)
+- [x] Add the complete December 21 article, five FAQs, and an adults-only photo.
+- [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.
+- [x] Verified all 46 document blocks, five FAQs, related links, contact links, canonical, description, FAQ schema, photo, blog listing, and desktop/mobile reading; left unpublished.
+
+# Previous task
 ## Resentment Toward an Addicted Family Member (2026-12-20)
 - [x] Add the complete December 20 article, five FAQs, and an adults-only photo.
 - [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.
