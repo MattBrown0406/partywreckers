@@ -12,7 +12,8 @@
 
 ## Database check (2026-12-20)
 - [x] Checked database pressure; report saved to Files.
-- [ ] Waiting on owner: approve or decline the move from Tiny to Mini, and the three background-job cleanups.
+- [x] Moved the database from Tiny to Mini on 2026-12-21 (owner approved); healthy afterwards.
+- [ ] Waiting on owner: approve or decline the three background-job cleanups (hourly backup job, clear old job history, stuck September lead event).
 
 # Previous task
 ## Overfunctioning in Families With Addiction (2026-12-18)
