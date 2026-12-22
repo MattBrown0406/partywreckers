@@ -1,4 +1,10 @@
 # Current task
+## When Your Family Doesn't Trust You in Recovery (2026-12-22)
+- [x] Add the complete December 22 article, five FAQs, and an adults-only photo.
+- [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.
+- [x] Verified all 50 document blocks, five FAQs, both in-text article links, related links, contact and podcast links, canonical, description, FAQ schema, photo, blog listing, and desktop/mobile reading; left unpublished.
+
+# Previous task
 ## Staying Sober Between Christmas and New Year's (2026-12-21)
 - [x] Add the complete December 21 article, five FAQs, and an adults-only photo.
 - [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.

@@ -1,3 +1,4 @@
+import blogImageFamilyTrust from "@/assets/blog-when-your-family-doesnt-trust-you-in-recovery.jpg.asset.json";
 import blogImageSoberWeek from "@/assets/blog-staying-sober-between-christmas-and-new-years.jpg.asset.json";
 import blogImageResentmentLedger from "@/assets/blog-resentment-toward-an-addicted-family-member.jpg.asset.json";
 import blogImageOverfunctioning from "@/assets/blog-overfunctioning-in-families-with-addiction.jpg.asset.json";
@@ -199,6 +200,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "when-your-family-doesnt-trust-you-in-recovery",
+    title: "When Your Family Doesn't Trust You in Recovery: The Wine in the Laundry Room",
+    date: "December 22, 2026",
+    image: blogImageFamilyTrust.url,
+    imageAlt: "A young man in a navy sweater holds a dish towel in a laundry room and moves a jug of detergent aside to find wine bottles hidden at the back of the shelf, some tied with red Christmas bows",
+    excerpt: "Sober, but your family still doesn't trust you? Matt Brown shares his first sober Christmas and how to rebuild trust in recovery, one ordinary day at a time.",
+    category: "Recovery"
+  },
   {
     id: "staying-sober-between-christmas-and-new-years",
     title: "Staying Sober Between Christmas and New Year's: The Week Nobody Knows What Day It Is",

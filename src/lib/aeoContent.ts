@@ -319,6 +319,27 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "when-your-family-doesnt-trust-you-in-recovery": {
+    eyebrow: "Article answer",
+    title: "Why doesn't my family trust me in recovery when I'm sober now?",
+    answer: "Your family doesn't trust you yet because your sobriety is new and their memories are not. They spent years being lied to, and a few months of good behavior can't outvote that history. Trust comes back slower than sobriety does. That's normal, not a verdict.",
+    bullets: [
+      "You rebuild trust by being boringly consistent for a long time. Not with speeches, not with big gestures, and definitely not by demanding it.",
+      "Transparency you offer freely rebuilds trust much faster than transparency someone has to pry out of you.",
+      "A living amends is showing up differently instead of explaining differently.",
+      "For families: it's okay not to trust someone yet, even someone you love who's doing the work.",
+    ],
+    nextSteps: [
+      "Do what you said you'd do, especially the small stuff.",
+      "Let them check without turning it into a fight.",
+      "Families: decide ahead of time whether alcohol will be served, and tell your loved one.",
+    ],
+    links: [
+      { label: "Living amends", href: "/blog/living-amends-what-recovery-asks-after-sorry" },
+      { label: "How to rebuild trust after addiction", href: "/blog/how-to-rebuild-trust-after-addiction" },
+      { label: "Reach out to Freedom Interventions", href: "https://freedominterventions.com/contact", external: true },
+    ],
+  },
   "staying-sober-between-christmas-and-new-years": {
     eyebrow: "Article answer",
     title: "Why is staying sober between Christmas and New Year's so hard?",
