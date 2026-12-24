@@ -1,4 +1,10 @@
 # Current task
+## Being Present in Recovery (2026-12-24)
+- [x] Add the complete December 24 article, five FAQs, and an adults-only photo.
+- [x] Register in blog data, answer summaries, sitemap, and prerender routes.
+- [x] Verified all 43 document blocks, five FAQs, photo, links, metadata, blog listing, Monday invitation, and desktop/mobile layout; left unpublished.
+
+# Previous task
 ## When Your Family Doesn't Trust You in Recovery (2026-12-22)
 - [x] Add the complete December 22 article, five FAQs, and an adults-only photo.
 - [x] Register the article in blog data, answer summaries, sitemap, and prerender routes.

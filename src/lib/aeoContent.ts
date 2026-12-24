@@ -319,6 +319,36 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "being-present-in-recovery": {
+    "eyebrow": "Article answer",
+    "title": "What does being present in recovery actually mean?",
+    "answer": "Being present in recovery means your body and your attention are in the same place at the same time. It's listening without planning your escape, remembering what people told you, and doing what you said you'd do. For most of us in active addiction, that was the first thing to go.",
+    "bullets": [
+        "Presence shows up as listening, remembering, and following through.",
+        "Early sobriety can feel awkward as the feelings you used to numb return.",
+        "Families can be cautious and glad at the same time."
+    ],
+    "nextSteps": [
+        "Give one conversation a day your full attention.",
+        "Keep small promises and write down one thing you remember before bed.",
+        "Have an exit plan and call someone if you need to leave."
+    ],
+    "links": [
+        {
+            "label": "Staying sober between Christmas and New Year's",
+            "href": "/blog/staying-sober-between-christmas-and-new-years"
+        },
+        {
+            "label": "Family trust in recovery",
+            "href": "/blog/when-your-family-doesnt-trust-you-in-recovery"
+        },
+        {
+            "label": "Reach out to Freedom Interventions",
+            "href": "https://freedominterventions.com/contact",
+            "external": true
+        }
+    ]
+},
   "when-your-family-doesnt-trust-you-in-recovery": {
     eyebrow: "Article answer",
     title: "Why doesn't my family trust me in recovery when I'm sober now?",

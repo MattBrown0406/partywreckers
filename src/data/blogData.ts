@@ -1,3 +1,4 @@
+import blogImagePresent from "@/assets/blog-being-present-in-recovery.jpg.asset.json";
 import blogImageFamilyTrust from "@/assets/blog-when-your-family-doesnt-trust-you-in-recovery.jpg.asset.json";
 import blogImageSoberWeek from "@/assets/blog-staying-sober-between-christmas-and-new-years.jpg.asset.json";
 import blogImageResentmentLedger from "@/assets/blog-resentment-toward-an-addicted-family-member.jpg.asset.json";
@@ -200,6 +201,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "being-present-in-recovery",
+    title: "Being Present in Recovery: The Christmas Eve I Actually Remembered",
+    date: "December 24, 2026",
+    image: blogImagePresent.url,
+    imageAlt: "Two adults sit on a living room rug beside a lit Christmas tree, a young man assembling an interlocking brick model while a woman gives him her attention",
+    excerpt: "Being present in recovery is the gift nobody can wrap. Matt Brown on the Christmas Eve he finally remembered, and simple ways to show up when it counts.",
+    category: "Recovery"
+  },
   {
     id: "when-your-family-doesnt-trust-you-in-recovery",
     title: "When Your Family Doesn't Trust You in Recovery: The Wine in the Laundry Room",
