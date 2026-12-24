@@ -3,6 +3,23 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { articleImageExists } from "./article-image-validation.mjs";
+import { blogSummaryTitles } from "./blog-summary-titles.mjs";
+
+// Publishing must recognize an existing summary in either valid property style.
+for (const quoted of [false, true]) {
+  const key = name => quoted ? JSON.stringify(name) : name;
+  const source = `export const articleAnswerSummaries = {
+  "being-present-in-recovery": {
+    ${key("eyebrow")}: "Article answer",
+    ${key("title")}: "What does being present in recovery actually mean?",
+  },
+};`;
+  assert.equal(blogSummaryTitles(source).get("being-present-in-recovery"),
+    "What does being present in recovery actually mean?",
+    `Summary not recognized with ${quoted ? "quoted" : "unquoted"} properties`);
+  assert.equal(blogSummaryTitles(source).has("missing-article"), false);
+}
+assert.equal(blogSummaryTitles("export const unrelated = {};").size, 0);
 
 const assetsDir = fileURLToPath(new URL("../src/assets/", import.meta.url));
 

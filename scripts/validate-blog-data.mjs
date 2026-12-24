@@ -7,6 +7,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { blogSummaryTitles } from "./blog-summary-titles.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
@@ -21,12 +22,7 @@ const articles = [...blogData.matchAll(entryPattern)].map((match) => ({
 }));
 
 const aeo = read("src/lib/aeoContent.ts");
-const summaryBlock = aeo.slice(aeo.indexOf("export const articleAnswerSummaries"));
-const summaryTitles = new Map(
-  [...summaryBlock.matchAll(/^ {2}"?([a-z0-9-]+)"?:\s*\{\s*eyebrow:[^\n]*\n\s*title:\s*"((?:[^"\\]|\\.)*)"/gm)].map(
-    (match) => [match[1], JSON.parse(`"${match[2]}"`)],
-  ),
-);
+const summaryTitles = blogSummaryTitles(aeo);
 
 const months = "January|February|March|April|May|June|July|August|September|October|November|December";
 const decode = (html) =>
