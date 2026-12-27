@@ -1,3 +1,4 @@
+import blogImageNewYearsPlan from "@/assets/blog-worried-about-a-loved-one-on-new-years-eve.jpg.asset.json";
 import blogImagePresent from "@/assets/blog-being-present-in-recovery.jpg.asset.json";
 import blogImageFamilyTrust from "@/assets/blog-when-your-family-doesnt-trust-you-in-recovery.jpg.asset.json";
 import blogImageSoberWeek from "@/assets/blog-staying-sober-between-christmas-and-new-years.jpg.asset.json";
@@ -201,6 +202,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "worried-about-a-loved-one-on-new-years-eve",
+    title: "Worried About a Loved One on New Year's Eve? What I Learned From \"Amateur Night\"",
+    date: "December 27, 2026",
+    image: blogImageNewYearsPlan.url,
+    imageAlt: "A woman in a burgundy sweater writes a safety plan in a notebook beside her phone and car keys while her adult son prepares to leave through a doorway",
+    excerpt: "Worried about a loved one on New Year's Eve? Interventionist Matt Brown shares a simple safety plan, what to say beforehand, and what to do January 1st.",
+    category: "Family Support"
+  },
   {
     id: "being-present-in-recovery",
     title: "Being Present in Recovery: The Christmas Eve I Actually Remembered",

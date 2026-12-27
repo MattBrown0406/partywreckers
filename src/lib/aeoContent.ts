@@ -319,6 +319,37 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "worried-about-a-loved-one-on-new-years-eve": {
+    "eyebrow": "Article answer",
+    "title": "What Should I Do If I'm Worried About a Loved One on New Year's Eve?",
+    "answer": "Make a plan before the 31st, not during it. Decide ahead of time where you'll be, what you will and won't do, and what would make you call for help. A plan made calmly this week beats every decision made in a panic at midnight.",
+    "bullets": [
+        "Arrange a safe ride, keep naloxone on hand when drugs may be involved, and choose a sober point person.",
+        "Have your own exit plan and set boundaries in a calm, sober moment.",
+        "Call 911 for signs of alcohol poisoning or overdose; do not let someone sleep it off."
+    ],
+    "nextSteps": [
+        "Write down your plan before December 31st and share it with someone you trust.",
+        "Write down what happened while it is fresh.",
+        "Talk with an interventionist, counselor, or family support group instead of carrying it alone."
+    ],
+    "links": [
+        {
+            "label": "Overdose safety plan for families",
+            "href": "/blog/overdose-safety-plan-for-families"
+        },
+        {
+            "label": "Documenting a loved one's addiction",
+            "href": "/blog/documenting-a-loved-ones-addiction"
+        },
+        {
+            "label": "Reach out to Freedom Interventions",
+            "href": "https://freedominterventions.com/contact",
+            "external": true
+        }
+    ]
+},
+
   "being-present-in-recovery": {
     eyebrow: "Article answer",
     title: "What does being present in recovery actually mean?",

@@ -1,4 +1,10 @@
 # Current task
+## Worried About a Loved One on New Year’s Eve (2026-12-27)
+- [x] Add the complete article, five FAQs, and an adults-only photo.
+- [x] Register in blog data and answer summaries.
+- [x] Full production build passed (303 routes, 191 articles); complete text, five FAQs, photo, metadata, related links, phone link, blog navigation and Monday invitation verified on desktop and phone; left unpublished.
+
+# Previous task
 ## Being Present in Recovery (2026-12-24)
 - [x] Add the complete December 24 article, five FAQs, and an adults-only photo.
 - [x] Register in blog data, answer summaries, sitemap, and prerender routes.
