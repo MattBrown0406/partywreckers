@@ -1,3 +1,4 @@
+import blogImageInsuranceReset from "@/assets/blog-insurance-for-addiction-treatment.jpg.asset.json";
 import blogImageNewYearsPlan from "@/assets/blog-worried-about-a-loved-one-on-new-years-eve.jpg.asset.json";
 import blogImagePresent from "@/assets/blog-being-present-in-recovery.jpg.asset.json";
 import blogImageFamilyTrust from "@/assets/blog-when-your-family-doesnt-trust-you-in-recovery.jpg.asset.json";
@@ -202,6 +203,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "insurance-for-addiction-treatment-before-the-deductible-resets",
+    title: "Insurance for Addiction Treatment Before the Deductible Resets: The Calculator on the Kitchen Table",
+    date: "December 28, 2026",
+    image: blogImageInsuranceReset.url,
+    imageAlt: "A thoughtful father sits at a kitchen table with a calculator, phone, and stack of insurance letters in warm evening light",
+    excerpt: "Insurance for addiction treatment often resets January 1. Interventionist Matt Brown shares what to ask your insurer now, and why money isn't a reason to wait.",
+    category: "Family Support"
+},
   {
     id: "worried-about-a-loved-one-on-new-years-eve",
     title: "Worried About a Loved One on New Year's Eve? What I Learned From \"Amateur Night\"",

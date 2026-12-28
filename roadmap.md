@@ -1,4 +1,11 @@
 # Current task
+## Insurance for Addiction Treatment Before the Deductible Resets (2026-12-28)
+- [x] Add the complete article, five FAQs, and an adults-only photo.
+- [x] Register in blog data and answer summaries; generate search and prerender routes.
+- [x] Full publishing build passed (304 routes, 192 articles); complete text, five FAQs, photo, metadata, related and contact links, phone link, Monday invitation, blog navigation, and desktop/phone reading verified; left unpublished.
+- Suggested "Be Ready Before They Say Yes to Treatment" and "How Much Does an Intervention Cost?" pages are unavailable; link two related existing articles instead. Correct "Friday" to "New Year's Eve" because December 31, 2026 is Thursday.
+
+# Previous task
 ## Worried About a Loved One on New Year’s Eve (2026-12-27)
 - [x] Add the complete article, five FAQs, and an adults-only photo.
 - [x] Register in blog data and answer summaries.

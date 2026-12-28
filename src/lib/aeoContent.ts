@@ -319,6 +319,36 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "insurance-for-addiction-treatment-before-the-deductible-resets": {
+    "eyebrow": "Article answer",
+    "title": "Does Insurance for Addiction Treatment Change on January 1st?",
+    "answer": "For a lot of families, yes. Most health plans run on a calendar year, which means your deductible and out-of-pocket maximum start over on January 1st. If your family has already spent a lot on medical care this year, treatment that happens before the reset may cost you less out of pocket.",
+    "bullets": [
+        "Check your plan’s actual reset date, current deductible, and out-of-pocket maximum.",
+        "Confirm covered treatment levels, prior authorization, and in-network programs.",
+        "A stay crossing January may apply to two plan years; verify how your insurer handles it."
+    ],
+    "nextSteps": [
+        "Call member services and keep the name, date, and reference number.",
+        "Ask a treatment center to verify benefits.",
+        "Explore Medicaid, state-funded programs, or sliding-scale care if coverage is unavailable."
+    ],
+    "links": [
+        {
+            "label": "How to pay for addiction treatment",
+            "href": "/blog/how-to-pay-for-addiction-treatment"
+        },
+        {
+            "label": "How interventionists choose a treatment center",
+            "href": "/blog/how-interventionists-choose-treatment-center"
+        },
+        {
+            "label": "Reach out to Freedom Interventions",
+            "href": "https://freedominterventions.com/contact",
+            "external": true
+        }
+    ]
+},
   "worried-about-a-loved-one-on-new-years-eve": {
     "eyebrow": "Article answer",
     "title": "What Should I Do If I'm Worried About a Loved One on New Year's Eve?",
