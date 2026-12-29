@@ -319,6 +319,36 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "new-years-resolution-to-quit-drinking": {
+    eyebrow: "Article answer",
+    title: "What Should Families Say About a Loved One’s New Year’s Resolution to Quit Drinking?",
+    answer: "Say yes to the goal, then ask about the plan. You don’t have to argue with the resolution. You just have to help make it real.",
+    bullets: [
+        "Support the goal without keeping a scoreboard of past attempts.",
+        "Ask what will be different, who else knows, and what happens if the resolution fails.",
+        "Heavy daily drinking can make sudden withdrawal dangerous; call a doctor or medical detox program before quitting."
+    ],
+    nextSteps: [
+        "Make an information call and check treatment coverage.",
+        "Agree on an “if this, then that” next step while your loved one is open.",
+        "Get family support and decide what you will no longer cover or explain away."
+    ],
+    links: [
+        {
+            label: "Check your insurance",
+            href: "/blog/insurance-for-addiction-treatment-before-the-deductible-resets"
+        },
+        {
+            label: "What to expect when you call an interventionist",
+            href: "/blog/what-to-expect-when-you-call-an-interventionist"
+        },
+        {
+            label: "Reach out to Freedom Interventions",
+            href: "https://freedominterventions.com/contact",
+            external: true
+        }
+    ]
+},
   "insurance-for-addiction-treatment-before-the-deductible-resets": {
     "eyebrow": "Article answer",
     "title": "Does Insurance for Addiction Treatment Change on January 1st?",

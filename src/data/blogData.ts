@@ -1,3 +1,4 @@
+import blogImageJanuarySpeech from "@/assets/blog-new-years-resolution-to-quit-drinking.jpg.asset.json";
 import blogImageInsuranceReset from "@/assets/blog-insurance-for-addiction-treatment.jpg.asset.json";
 import blogImageNewYearsPlan from "@/assets/blog-worried-about-a-loved-one-on-new-years-eve.jpg.asset.json";
 import blogImagePresent from "@/assets/blog-being-present-in-recovery.jpg.asset.json";
@@ -203,6 +204,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "new-years-resolution-to-quit-drinking",
+    title: "“I’ll Quit on January 1st”: What to Do With a Loved One’s New Year’s Resolution to Quit Drinking",
+    date: "December 29, 2026",
+    image: blogImageJanuarySpeech.url,
+    imageAlt: "A young adult man with a notebook and phone talks with his mother at a kitchen table in winter morning light",
+    excerpt: "Is someone you love promising to quit drinking on January 1st? Interventionist Matt Brown shares what families can say and do this week to make it real.",
+    category: "Family Support",
+  },
   {
     id: "insurance-for-addiction-treatment-before-the-deductible-resets",
     title: "Insurance for Addiction Treatment Before the Deductible Resets: The Calculator on the Kitchen Table",

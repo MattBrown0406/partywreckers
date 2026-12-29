@@ -1,4 +1,11 @@
 # Current task
+## New Year’s Resolution to Quit Drinking (2026-12-29)
+- [x] Add the complete article, five FAQs, and an adults-only photo.
+- [x] Register in blog data and answer summaries.
+- [x] Full publishing build passed (305 routes, 193 articles); complete text, five FAQs, photo, metadata, suggested and related links, Monday invitation, blog navigation, and desktop/phone reading verified; left unpublished.
+- The suggested interventionist article is linked under Related Reading because the suggested phrase occurs inside a plain-text FAQ answer.
+
+# Previous task
 ## Insurance for Addiction Treatment Before the Deductible Resets (2026-12-28)
 - [x] Add the complete article, five FAQs, and an adults-only photo.
 - [x] Register in blog data and answer summaries; generate search and prerender routes.
