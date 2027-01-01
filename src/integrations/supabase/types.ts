@@ -21,18 +21,19 @@ export type Database = {
           email: string
           id: string
           message: string | null
-          metadata: Json
+          metadata: NonNullable<Json>
           name: string
           source_path: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           created_at?: string
           email: string
           id?: string
           message?: string | null
-          metadata?: Json
+          metadata?: NonNullable<Json>
           name: string
           source_path?: string | null
           status?: string
@@ -43,7 +44,7 @@ export type Database = {
           email?: string
           id?: string
           message?: string | null
-          metadata?: Json
+          metadata?: NonNullable<Json>
           name?: string
           source_path?: string | null
           status?: string
@@ -58,12 +59,13 @@ export type Database = {
           destination_url: string | null
           event_name: string
           id: string
-          metadata: Json
+          metadata: NonNullable<Json>
           page_title: string | null
           referrer: string | null
           source_path: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           anonymous_id?: string | null
           created_at?: string
@@ -71,7 +73,7 @@ export type Database = {
           destination_url?: string | null
           event_name: string
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           page_title?: string | null
           referrer?: string | null
           source_path?: string | null
@@ -84,7 +86,7 @@ export type Database = {
           destination_url?: string | null
           event_name?: string
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           page_title?: string | null
           referrer?: string | null
           source_path?: string | null
@@ -104,7 +106,7 @@ export type Database = {
           episode_slug: string | null
           id: string
           is_public: boolean
-          metadata: Json
+          metadata: NonNullable<Json>
           on_air_ok: boolean
           public_question: string | null
           question: string
@@ -113,6 +115,7 @@ export type Database = {
           topic: string | null
           wants_reply: boolean
         }
+        ComputedFields: never
         Insert: {
           admin_notes?: string | null
           answered_at?: string | null
@@ -124,7 +127,7 @@ export type Database = {
           episode_slug?: string | null
           id?: string
           is_public?: boolean
-          metadata?: Json
+          metadata?: NonNullable<Json>
           on_air_ok: boolean
           public_question?: string | null
           question: string
@@ -144,7 +147,7 @@ export type Database = {
           episode_slug?: string | null
           id?: string
           is_public?: boolean
-          metadata?: Json
+          metadata?: NonNullable<Json>
           on_air_ok?: boolean
           public_question?: string | null
           question?: string
@@ -158,19 +161,20 @@ export type Database = {
       party_wreckers_podcast_feed_cache: {
         Row: {
           id: string
-          payload: Json
+          payload: NonNullable<Json>
           source_url: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
-          payload: Json
+          payload: NonNullable<Json>
           source_url: string
           updated_at?: string
         }
         Update: {
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           source_url?: string
           updated_at?: string
         }
@@ -183,17 +187,18 @@ export type Database = {
           event_name: string
           id: number
           last_error: string | null
-          payload: Json
+          payload: NonNullable<Json>
           sent_at: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           created_at?: string
           event_name: string
           id?: never
           last_error?: string | null
-          payload?: Json
+          payload?: NonNullable<Json>
           sent_at?: string | null
           status?: string
         }
@@ -203,7 +208,7 @@ export type Database = {
           event_name?: string
           id?: never
           last_error?: string | null
-          payload?: Json
+          payload?: NonNullable<Json>
           sent_at?: string | null
           status?: string
         }
@@ -214,7 +219,10 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      get_followup_automation_secret: { Args: never; Returns: string }
+      get_followup_automation_secret: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
     }
     Enums: {
       [_ in never]: never
