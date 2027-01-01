@@ -1,3 +1,4 @@
+import blogImageHopeFamilies from "@/assets/blog-hope-for-families-of-addicts.jpg.asset.json";
 import blogImageJanuarySpeech from "@/assets/blog-new-years-resolution-to-quit-drinking.jpg.asset.json";
 import blogImageInsuranceReset from "@/assets/blog-insurance-for-addiction-treatment.jpg.asset.json";
 import blogImageNewYearsPlan from "@/assets/blog-worried-about-a-loved-one-on-new-years-eve.jpg.asset.json";
@@ -204,6 +205,15 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "hope-for-families-of-addicts",
+    title: "Hope for Families of Addicts: The Card on My Refrigerator",
+    date: "December 31, 2026",
+    image: blogImageHopeFamilies.url,
+    imageAlt: "An adult hand rests beside a handwritten holiday card held to a refrigerator by a fish-shaped magnet, with a mug of coffee nearby",
+    excerpt: "Is there real hope for families of addicts? Interventionist Matt Brown shares what one year can change, and one small step you can take before the new year.",
+    category: "Family Support"
+},
   {
     id: "new-years-resolution-to-quit-drinking",
     title: "“I’ll Quit on January 1st”: What to Do With a Loved One’s New Year’s Resolution to Quit Drinking",

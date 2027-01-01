@@ -1,4 +1,11 @@
 # Current task
+## Hope for Families of Addicts (2026-12-31)
+- [x] Add the complete article, five FAQs and a refrigerator-card photo with no children.
+- [x] Register in blog data and answer summaries.
+- [x] Full publishing build passed (306 routes, 194 articles); complete text, five FAQs, numbered steps, photo, metadata, links, Monday invitation, blog navigation and desktop/phone reading verified; left unpublished.
+- Suggested related titles are unavailable; use the existing phone-call and family-support-team articles.
+
+# Previous task
 ## New Year’s Resolution to Quit Drinking (2026-12-29)
 - [x] Add the complete article, five FAQs, and an adults-only photo.
 - [x] Register in blog data and answer summaries.

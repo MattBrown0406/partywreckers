@@ -319,6 +319,36 @@ export const glossaryTerms = [
 ];
 
 export const articleAnswerSummaries: Record<string, AnswerBlockContent> = {
+  "hope-for-families-of-addicts": {
+    eyebrow: "Article answer",
+    title: "Is There Really Hope for Families of Addicts?",
+    answer: "Yes. People recover from addiction every day, and families heal right alongside them. It rarely happens on its own and almost never in a straight line, but it happens far more often than it feels like when you're in the middle of it.",
+    bullets: [
+        "Hope often follows action, rather than arriving before it.",
+        "A year can bring treatment, new routines and gradually rebuilt trust; progress is not guaranteed or linear.",
+        "Your family's healing does not have to wait for your loved one to get sober."
+    ],
+    nextSteps: [
+        "Write down where things stand tonight.",
+        "Save one number and put a call on the calendar for January 2nd.",
+        "Tell one person the truth; call 911 if there is immediate danger."
+    ],
+    links: [
+        {
+            label: "The Phone Call You Keep Not Making",
+            href: "/blog/the-phone-call-you-keep-not-making"
+        },
+        {
+            label: "Build a family support team",
+            href: "/blog/support-team-for-a-loved-one-with-addiction"
+        },
+        {
+            label: "Reach out to Freedom Interventions",
+            href: "https://freedominterventions.com/contact",
+            external: true
+        }
+    ]
+},
   "new-years-resolution-to-quit-drinking": {
     eyebrow: "Article answer",
     title: "What Should Families Say About a Loved One’s New Year’s Resolution to Quit Drinking?",
